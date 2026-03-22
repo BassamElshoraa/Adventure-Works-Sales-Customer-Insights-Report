@@ -98,16 +98,6 @@ Includes:
 
 ![Customer Drillthrough](https://raw.githubusercontent.com/BassamElshoraa/Adventure-Works-Sales-Customer-Insights-Report/main/Screenshot%202026-03-22%20211508.png)
 
----
-
-### 5. **Tooltip & Q&A**
-**Purpose:** Enhances interactivity by providing quick contextual insights and allowing users to ask natural language questions directly from the report.
-
-Includes:
-- Tooltip page for category-level profit insights
-- Q&A support for interactive question-based analysis
-
-![Tooltip Page](https://raw.githubusercontent.com/BassamElshoraa/Adventure-Works-Sales-Customer-Insights-Report/main/Screenshot%202026-03-22%20211523.png)
 
 ---
 
