@@ -43,7 +43,7 @@ Includes:
 - Total Profit by Country
 - Product Details by Category
 
-![Executive Summary Page](https://raw.githubusercontent.com/BassamElshoraa/Adventure-Works-Sales-Customer-Insights-Report/main/Screenshot%202026-03-22%20211415.png)
+![Executive Summary Page](https://github.com/BassamElshoraa/Adventure-Works-Sales-Customer-Insights-Report/blob/main/Screenshot%202026-03-22%20211435.png)
 
 ---
 
@@ -60,7 +60,7 @@ Includes:
 - Weekly Return Volume
 - Forecast-style trend visualization
 
-![Product & Prices Details](https://raw.githubusercontent.com/BassamElshoraa/Adventure-Works-Sales-Customer-Insights-Report/main/Screenshot%202026-03-22%20211435.png)
+![Product & Prices Details](https://github.com/BassamElshoraa/Adventure-Works-Sales-Customer-Insights-Report/blob/main/Screenshot%202026-03-22%20211452.png)
 
 ---
 
@@ -81,23 +81,6 @@ Includes:
 - Customer Details table
 
 ![Customer Details](https://raw.githubusercontent.com/BassamElshoraa/Adventure-Works-Sales-Customer-Insights-Report/main/Screenshot%202026-03-22%20211452.png)
-
----
-
-### 4. **Customer Drillthrough**
-**Purpose:** Enables detailed customer-level analysis for deeper business insight.
-
-Includes:
-- Customer Orders
-- Quantity Sold
-- Total Cost
-- Total Revenue
-- Total Profit
-- Profit Margin %
-- Detailed customer-level table for investigation and comparison
-
-![Customer Drillthrough](https://raw.githubusercontent.com/BassamElshoraa/Adventure-Works-Sales-Customer-Insights-Report/main/Screenshot%202026-03-22%20211508.png)
-
 
 ---
 
